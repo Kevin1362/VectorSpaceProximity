@@ -1,8 +1,8 @@
 # Vector Space Proximity / Mini Information Retrieval System
 
 ## Student / Team Information
-**Student Name:** Deep Patel  
-**Team Member Names:** Deep Patel  
+**Student Name:** Kevinkumar Patel  
+**Team Member Names:** Prajesh Bhatt  
 **Project Type:** Jupyter Notebook Workshop / Lab  
 **Notebook File:** `VectorSpaceProximity_Completed.ipynb`
 
